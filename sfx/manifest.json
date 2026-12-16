@@ -1,0 +1,162 @@
+{
+"crowd_calm": {
+"loop": [
+0.12,
+24.0
+]
+},
+"crowd_angry": {
+"loop": [
+0.12,
+24.0
+]
+},
+"roar": {},
+"palmas_a": {},
+"palmas_b": {},
+"bombo": {},
+"canto_0": {},
+"canto_1": {},
+"canto_2": {},
+"canto_3": {},
+"canto_4": {},
+"canto_es_0": {},
+"canto_es_1": {},
+"canto_es_2": {},
+"amb_city": {
+"loop": [
+0.12,
+24.0
+]
+},
+"amb_rain": {
+"loop": [
+0.12,
+24.0
+]
+},
+"amb_forest": {
+"loop": [
+0.12,
+24.0
+]
+},
+"amb_obra": {
+"loop": [
+0.12,
+12.0
+]
+},
+"amb_estadio": {
+"loop": [
+0.12,
+11.0
+]
+},
+"fire": {
+"loop": [
+0.12,
+12.0
+]
+},
+"fire_roar": {
+"loop": [
+0.12,
+11.6
+]
+},
+"heli": {
+"loop": [
+0.12,
+7.6
+]
+},
+"water_jet": {
+"loop": [
+0.12,
+10.0
+]
+},
+"engine": {
+"loop": [
+0.12,
+3.6
+]
+},
+"birds_1": {},
+"birds_2": {},
+"thunder": {},
+"hit_0": {},
+"hit_1": {},
+"hit_2": {},
+"hit_3": {},
+"hit_4": {},
+"shield_0": {},
+"shield_1": {},
+"shield_2": {},
+"shield_3": {},
+"metal_0": {},
+"metal_1": {},
+"metal_2": {},
+"metal_3": {},
+"vox_m_0": {},
+"vox_m_1": {},
+"vox_m_2": {},
+"vox_m_3": {},
+"vox_m_4": {},
+"vox_m_5": {},
+"vox_f_0": {},
+"vox_f_1": {},
+"vox_f_2": {},
+"vox_f_3": {},
+"scream_0": {},
+"scream_1": {},
+"scream_2": {},
+"scream_3": {},
+"effort_0": {},
+"effort_1": {},
+"effort_2": {},
+"glass_0": {},
+"glass_1": {},
+"glass_2": {},
+"glass_3": {},
+"glass_4": {},
+"glass_5": {},
+"rock_0": {},
+"rock_1": {},
+"rock_2": {},
+"whoosh_0": {},
+"whoosh_1": {},
+"whoosh_2": {},
+"barricade_0": {},
+"barricade_1": {},
+"barricade_2": {},
+"barricade_3": {},
+"step_0": {},
+"step_1": {},
+"step_2": {},
+"step_3": {},
+"whistle_police": {},
+"whistle_crowd": {},
+"shot_0": {},
+"shot_1": {},
+"shot_2": {},
+"shot_3": {},
+"shot_4": {},
+"volley": {},
+"petardo_0": {},
+"petardo_1": {},
+"petardo_2": {},
+"petardo_3": {},
+"petardo_4": {},
+"hiss_0": {},
+"hiss_1": {},
+"hiss_2": {},
+"gas_launch": {},
+"molotov": {},
+"explosion": {},
+"siren_0": {},
+"siren_1": {},
+"siren_2": {},
+"arrest": {}
+}
