@@ -158,5 +158,157 @@
 "siren_0": {},
 "siren_1": {},
 "siren_2": {},
-"arrest": {}
+"arrest": {},
+"baton_0": {},
+"baton_1": {},
+"baton_2": {},
+"baton_3": {},
+"baton_4": {},
+"baton_5": {},
+"punch_0": {},
+"punch_1": {},
+"punch_2": {},
+"punch_3": {},
+"punch_4": {},
+"punch_5": {},
+"kick_0": {},
+"kick_1": {},
+"kick_2": {},
+"kick_3": {},
+"shove_0": {},
+"shove_1": {},
+"shove_2": {},
+"shove_3": {},
+"shove_4": {},
+"fall_0": {},
+"fall_1": {},
+"fall_2": {},
+"fall_3": {},
+"fall_4": {},
+"fall_5": {},
+"gear_0": {},
+"gear_1": {},
+"gear_2": {},
+"gear_3": {},
+"stone_0": {},
+"stone_1": {},
+"stone_2": {},
+"stone_3": {},
+"stone_4": {},
+"stoneshield_0": {},
+"stoneshield_1": {},
+"stoneshield_2": {},
+"stoneshield_3": {},
+"launcher_0": {},
+"launcher_1": {},
+"launcher_2": {},
+"launcher_3": {},
+"rifle_0": {},
+"rifle_1": {},
+"rifle_2": {},
+"rifle_3": {},
+"rifle_4": {},
+"canister_0": {},
+"canister_1": {},
+"canister_2": {},
+"blast_0": {},
+"blast_1": {},
+"blast_2": {},
+"firebomb_0": {},
+"firebomb_1": {},
+"firebomb_2": {},
+"crash_0": {},
+"crash_1": {},
+"crash_2": {},
+"crash_3": {},
+"caralarm": {},
+"pain_0": {},
+"pain_1": {},
+"pain_2": {},
+"pain_3": {},
+"pain_4": {},
+"pain_5": {},
+"pain_6": {},
+"pain_7": {},
+"warcry_0": {},
+"warcry_1": {},
+"warcry_2": {},
+"warcry_3": {},
+"warcry_4": {},
+"radio_0": {},
+"radio_1": {},
+"radio_2": {},
+"bark_0": {},
+"bark_1": {},
+"bark_2": {},
+"laugh_0": {},
+"laugh_1": {},
+"laugh_2": {},
+"boots": {
+"loop": [
+0.12,
+8.0
+]
+},
+"stampede": {
+"loop": [
+0.12,
+8.0
+]
+},
+"melee": {
+"loop": [
+0.12,
+11.0
+]
+},
+"riot": {
+"loop": [
+0.12,
+11.5
+]
+},
+"distant": {
+"loop": [
+0.12,
+16.5
+]
+},
+"shieldbeat": {},
+"batucada": {
+"loop": [
+0.12,
+8.88889
+]
+},
+"sirenpass_0": {},
+"sirenpass_1": {},
+"feedback": {},
+"mus_calma": {
+"loop": [
+0.12,
+19.2
+]
+},
+"mus_pulso": {
+"loop": [
+0.12,
+19.2
+]
+},
+"mus_choque": {
+"loop": [
+0.12,
+19.2
+]
+},
+"victoria": {},
+"derrota": {},
+"inicio": {},
+"alerta": {},
+"ui_sel": {},
+"ui_orden": {},
+"ui_no": {},
+"ui_hab": {},
+"ui_nivel": {}
 }
